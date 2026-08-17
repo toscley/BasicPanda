@@ -1,0 +1,1 @@
+This notebook is a pandas exercise journal using Google Play Store and IMDB datasets. It covers basic exploration (head, describe, filtering), grouping and pivot tables, data cleaning (filling missing values, parsing size/install strings), and IMDB EDA with matplotlib visualizations (top movies, rating vs. revenue, ratings by year, top actors/directors).
